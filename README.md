@@ -169,8 +169,8 @@ I'm interested in connecting with cloud engineers, DevOps professionals, and tec
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-sayyedafnaan98--sa-181717?style=flat-square&logo=github)](https://github.com/sayyedafnaan98-sa)
-[![Email](https://img.shields.io/badge/Email-sayyedafnaan98%40gmail.com-D14836?style=flat-square&logo=gmail)](mailto:sayyedafnaan98@gmail.com)
-[![Phone](https://img.shields.io/badge/Phone-%2B1%20872--221--0042-2E8B57?style=flat-square&logo=phone)](tel:+18722210042)
+[![Email](https://img.shields.io/badge/Email-afnaan.sayyed87%40gmail.com-D14836?style=flat-square&logo=gmail)](mailto:afnaan.sayyed87@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-%2B1%20331--225--5160-2E8B57?style=flat-square&logo=phone)](tel:+13312255160)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:38BDF8&height=100&section=footer" width="100%" alt="Footer banner" />
 
