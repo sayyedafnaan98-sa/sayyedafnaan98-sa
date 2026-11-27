@@ -10,30 +10,37 @@
 
 ## About Me
 
-I'm **Afnaan Shafkat Sayyed**, a **Senior Cloud Engineer** with **5+ years of experience** designing, deploying, and managing scalable, secure, and highly available cloud infrastructure across AWS and Microsoft Azure.
+I'm **Afnaan Shafkat Sayyed**, a **Cloud & Identity Security Engineer** with **5+ years of experience** in IT, including four years of Microsoft cloud and IAM consulting for U.S. clients in legal, financial services, healthcare, and tech.
 
 My expertise includes:
 
-- ☁️ Multi-cloud infrastructure across AWS and Azure
-- 🧱 Infrastructure as Code using Terraform, CloudFormation, and Azure Bicep
-- 🚀 CI/CD automation using Jenkins, GitHub Actions, GitLab CI/CD, and Azure DevOps
-- 🐳 Containerization and orchestration using Docker, Kubernetes, EKS, ECS, and AKS
-- 🔐 Cloud security, IAM, encryption, governance, and compliance
-- 📊 Monitoring, incident management, disaster recovery, and cost optimization
+- 🪪 Identity and access management with Entra ID P2 and Okta: SSO (SAML 2.0, OIDC, OAuth 2.0), MFA, Conditional Access, and SCIM
+- 🏛️ Identity governance with SailPoint and RSA IGL: app onboarding, role models, SoD policies, and access certifications
+- 🔐 Privileged access management with CyberArk and Entra PIM: vaulting, credential rotation, session recording, and just-in-time access
+- 🛡️ Security operations with Microsoft Sentinel and KQL, plus Purview DLP and compliance (HIPAA, SOX, SOC 2, ISO 27001, NIST/CIS)
+- 🔄 Hybrid identity and migrations with Active Directory, Entra Connect, and Microsoft 365
+- 🧱 Infrastructure as Code and automation with Terraform, PowerShell, Python, and Microsoft Graph
 
-I enjoy building reliable cloud platforms, automating infrastructure, improving deployment processes, and solving real-world engineering challenges.
+I enjoy walking into complex environments, figuring out what's actually there, and leaving them more secure, better governed, and easier to run.
 
 ## Technical Skills
 
 | Category | Technologies |
 |---|---|
+| **Identity & Access** | Microsoft Entra ID, Okta, SSO, SAML 2.0, OIDC, OAuth 2.0, SCIM, MFA, Conditional Access, Active Directory, Entra Connect |
+| **Identity Governance** | SailPoint, RSA IGL, Access Certifications, Role Modeling, SoD Policies, JML Automation |
+| **Privileged Access** | CyberArk, Entra PIM, Just-in-Time Access, Credential Vaulting & Rotation, PSM Session Recording |
+| **Security Operations** | Microsoft Sentinel, KQL, Microsoft Defender, Incident Response, Identity Threat Detection |
+| **Data Protection & Compliance** | Microsoft Purview, Sensitivity Labels, DLP, HIPAA, SOX, SOC 2, ISO 27001, NIST, CIS |
+| **Microsoft 365 & Endpoint** | Microsoft 365, Exchange Online, SharePoint, Teams, Intune |
+| **IT Service Management** | ServiceNow CMDB, PKI & Certificate Management |
 | **Cloud Platforms** | AWS, Microsoft Azure, GCP |
 | **AWS Services** | EC2, S3, VPC, IAM, Lambda, EKS, ECS, RDS, DynamoDB, CloudFront, Route 53, CloudWatch, KMS, Secrets Manager, API Gateway |
 | **Azure Services** | Azure VMs, AKS, Azure Functions, Azure Storage, Azure Monitor, Azure Key Vault, Azure DevOps, Azure Policy |
 | **Infrastructure as Code** | Terraform, AWS CloudFormation, Azure Bicep, Ansible |
 | **DevOps & CI/CD** | Jenkins, GitHub Actions, GitLab CI/CD, Azure DevOps, Git, Argo CD, GitOps |
 | **Containers** | Docker, Kubernetes, Helm, Kustomize |
-| **Programming & Scripting** | Python, Bash, PowerShell, SQL |
+| **Programming & Scripting** | Python, Bash, PowerShell, SQL, Microsoft Graph API |
 | **Monitoring** | Prometheus, Grafana, Splunk, Datadog, ELK Stack, OpenTelemetry, CloudWatch, Azure Monitor |
 | **Security** | IAM, RBAC, SSO, HashiCorp Vault, Encryption, DevSecOps, Zero Trust, HIPAA, HITECH, PCI DSS, SOC 2 |
 | **Networking** | VPC/VNet, TCP/IP, DNS, VPN, Load Balancing, Firewalls, CDN, Hybrid Cloud, Multi-Region Architecture |
@@ -144,7 +151,7 @@ A machine-learning web application that predicts smartphone price categories usi
 ## Education
 
 - **Master's in Information Systems** — DePaul University, Illinois, USA
-- **Bachelor of Engineering in Mechanical Engineering** — Vishwakarma Institute of Information Technology, India
+- **Bachelor of Technology (BTech) in Mechanical Engineering** — Vishwakarma Institute of Information Technology, India
 
 ## Areas of Interest
 
