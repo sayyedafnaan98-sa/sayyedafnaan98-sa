@@ -84,41 +84,55 @@ A machine-learning web application that predicts smartphone price categories usi
 
 ## Professional Experience
 
-### Senior Cloud Engineer — UnitedHealth Group, USA
+### Conference Services & AV Technology Support Technician — DePaul University, USA
 
-*June 2025 – Present*
+*January 2025 – June 2026*
 
-- Engineer AWS and Azure infrastructure for healthcare applications, claims processing, analytics, and AI/ML workloads.
-- Automated provisioning of **100+ cloud resources** using Terraform and Python, reducing environment setup time by **50%**.
-- Designed private networking across AWS VPCs and Azure VNets for **20+ application and data services**.
-- Support containerized workloads on Amazon EKS and Azure Kubernetes Service, with a **99.9% production availability target**.
-- Standardized CI/CD pipelines, reducing deployment effort by **35%**.
-- Improved monitoring and incident response, reducing infrastructure MTTR by **25%**.
-- Implemented backup and recovery practices targeting **15-minute RPO** and **4-hour RTO**.
-- Optimized cloud resource utilization, reducing compute and storage spend by **15%**.
+- Served as the go-to lead for AV and technology issues across conference and event spaces, handling projectors, screen sharing, audio, microphones, and speakers.
+- Managed guest login credentials and account access for event attendees and presenters.
+- Supported Microsoft Teams and Outlook for hybrid meetings and events.
+- Supported event management and coordination alongside technical duties.
 
-### Cloud Engineer — Mphasis, India
+### Cloud Engineering Team Lead — Alif Cloud IT Consulting, India
 
-*July 2022 – August 2024*
+*August 2022 – August 2024*
 
-- Migrated **50+ banking application servers** from on-premises environments to AWS.
-- Migrated **5+ banking databases** using AWS Database Migration Service.
-- Standardized infrastructure provisioning with Terraform and CloudFormation, reducing manual effort by **35%**.
-- Strengthened access governance with IAM, KMS encryption, private subnet isolation, and CloudTrail.
-- Improved monitoring and troubleshooting, reducing MTTR by **25%**.
-- Reduced monthly AWS infrastructure expenditure by **15%** through rightsizing and storage lifecycle policies.
-- Developed Python and Bash scripts for proactive infrastructure health checks and capacity analysis.
+- Led a **four-engineer** internal R&D team focused on automation and cost reduction across client environments; owned deliverables and served as the team's direct line to the CEO.
+- Automated joiner/mover/leaver (JML) user onboarding with PowerShell and Microsoft Graph API, cutting provisioning time from **2–3 days to under 2 hours**.
+- SailPoint & RSA IGL: Onboarded **10 applications** for **500+ users** across client tenants, building connectors, aggregation and provisioning jobs, role-based access models with SoD policies, and access certification campaigns.
+- Deployed Microsoft Sentinel end to end (Log Analytics workspace, data connectors, KQL analytics rules for identity and endpoint threats, workbooks); triaged incidents as the SOC escalation point.
+- Delivered Entra ID P2 implementations on Zero Trust principles, including risk-based Conditional Access, MFA, just-in-time privileged access with PIM, RBAC, and access reviews, for client tenants of **150+ users**.
+- Integrated **12+ SaaS apps** with Entra ID SSO (SAML 2.0, OIDC) and SCIM provisioning.
+- Okta IAM: Managed SSO, MFA, and SCIM provisioning for **500+ users** across client tenants and **10 applications**, reducing authentication-related incidents by **35%**.
+- CyberArk PAM: Maintained platform availability across **150+ privileged accounts** by managing safes, credential rotation, PSM sessions, and CPM failures.
+- Governed non-human identities: app registrations, service principals, and managed identities.
+- Implemented Microsoft Purview sensitivity labels, data classification, and DLP policies to protect client data in legal, financial services, and healthcare environments.
+- Ran audits and compliance checks against HIPAA, SOX, SOC 2, ISO 27001, and NIST/CIS controls by client; produced audit evidence and led remediation and modernization.
+- Provisioned infrastructure as code with Terraform and built Grafana dashboards for service health monitoring on a site reliability engineering engagement.
 
-### Cloud Engineer — Infosys, India
+### Cloud Engineer — Alif Cloud IT Consulting, India
 
-*October 2020 – June 2022*
+*July 2021 – August 2022*
 
-- Provisioned AWS infrastructure using EC2, VPC, subnets, security groups, Application Load Balancer, and Auto Scaling.
-- Automated infrastructure provisioning with Terraform and CloudFormation, reducing manual setup effort by **30%**.
-- Built Jenkins, Git, and Maven CI/CD pipelines, reducing deployment turnaround time by **25%**.
-- Implemented multi-AZ architecture, load balancing, Route 53 routing, and backup and recovery procedures.
-- Improved incident diagnosis through CloudWatch dashboards, alarms, CloudTrail, and Linux troubleshooting.
-- Supported cloud security controls and production incident root-cause analysis.
+- Delivered near-full Microsoft 365 E3 implementations for U.S. clients in legal, tech, financial services, and healthcare, covering licensing, Entra ID, Exchange Online, SharePoint, Teams, Intune, and Microsoft Defender.
+- Migrated clients from legacy systems to Microsoft 365 and cloud-based identity.
+- Deployed Intune for mobile device management (MDM), device enrollment, and compliance policies, and Microsoft Defender for endpoint protection.
+- Configured MFA and Conditional Access policies in Entra ID across client tenants.
+- Administered on-premises Active Directory Domain Services (users, groups, OUs) and configured Entra Connect hybrid identity sync for client tenants of **150+ users** during cloud migrations.
+- ServiceNow CMDB: Maintained **500+ configuration items** and service relationships, improving CMDB data accuracy to **98%** through reconciliation and change validation.
+- PKI & Certificate Management: Managed **200+ SSL/TLS certificates** and kept renewals on schedule through automated expiration monitoring, chain verification, and CRL/OCSP validation.
+- Supported Azure virtual machines and Azure Logic Apps workflows; worked within teams supporting AWS, GCP, and hybrid cloud environments.
+- Supported containerized workloads (Docker, Kubernetes) and infrastructure-as-code pipelines in client environments.
+- Provided escalation support for Teams, Outlook, and Microsoft 365 apps during U.S. business hours.
+
+### Cloud Infrastructure Intern — Alif Cloud IT Consulting, India
+
+*August 2020 – June 2021*
+
+- Supported Microsoft 365 administration for U.S. client tenants, including user provisioning, licensing, and mailbox and group management in Azure AD and Exchange Online.
+- Resolved end-user issues across Teams, Outlook, SharePoint, and OneDrive during U.S. business hours.
+- Supported VPN connectivity and remote-access troubleshooting for client users.
+- Converted from intern to full-time Cloud Engineer before completing my undergraduate degree.
 
 ## Certifications
 
